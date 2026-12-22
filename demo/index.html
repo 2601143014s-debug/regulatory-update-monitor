@@ -2,21 +2,21 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Regulatory Update Monitor — GUM prototype</title>
 <style>
-:root{--ink:#1f2933;--ink2:#3e4c59;--muted:#616e7c;--line:#d9dee3;--line2:#cbd2d9;--bg:#f5f6f7;--panel:#fff;--accent:#1b3a5c;--accent2:#24476e;--high:#9b2226;--med:#8a5a00;--low:#2f5d50}
+:root{--ink:#121212;--ink2:#333;--muted:#595959;--line:#e5e0c8;--line2:#d9d2ae;--bg:#fffdf4;--panel:#fff;--accent:#121212;--accent2:#000;--brand:#ffd000;--brand-soft:#fff6d5;--high:#9b2226;--med:#8a5a00;--low:#2f5d50}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55}
-header{background:#fff;border-bottom:3px solid var(--accent)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Gotham,"Helvetica Neue",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px;line-height:1.55}
+header{background:#fff;border-top:6px solid var(--brand);border-bottom:1px solid var(--line)}
 .head-in{max-width:1080px;margin:0 auto;padding:28px 24px 24px}
 .brand{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:20px}
-.mark{width:38px;height:38px;border:1px solid var(--accent);display:grid;place-items:center;background:#fff}
+.mark{height:38px;padding:0 12px;display:grid;place-items:center;background:#121212;color:#fff;font-weight:800;letter-spacing:.14em;font-size:17px}
 .mark svg{width:22px;height:22px}
-.brand-name{font-size:17px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+.brand-name{font-size:15px;font-weight:700;letter-spacing:.06em;color:var(--ink)}
 .brand-sub{font-size:12px;color:var(--muted);letter-spacing:.04em}
-.eyebrow,.eyebrow2{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line2);padding:3px 8px;background:#fff}
+.eyebrow,.eyebrow2{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#121212;border:0;padding:4px 10px;background:var(--brand)}
 .eyebrow i{display:none}
-h1{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:34px;font-weight:600;margin:14px 0 8px;color:var(--ink);letter-spacing:0}
+h1{font-family:Gotham,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif;font-weight:800;font-size:34px;font-weight:600;margin:14px 0 8px;color:var(--ink);letter-spacing:0}
 .lede{max-width:760px;color:var(--ink2);margin:0 0 16px;font-size:15.5px}
-.head-meta{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);background:#fafbfc;width:fit-content;max-width:100%}
+.head-meta{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);background:var(--brand-soft);width:fit-content;max-width:100%}
 .chip{font-size:12.5px;color:var(--ink2);padding:6px 12px;border-right:1px solid var(--line)}
 .chip:last-child{border-right:0}
 .chip b{color:var(--ink)}
@@ -24,19 +24,19 @@ h1{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:34px;font-w
 .off{background:#b0b7bf}
 main{max-width:1080px;margin:0 auto;padding:24px}
 .runhero{background:var(--panel);border:1px solid var(--line2);padding:24px 28px}
-.runhero h2{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:600;margin:12px 0 8px}
+.runhero h2{font-family:Gotham,"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:24px;font-weight:600;margin:12px 0 8px}
 .runhero p{color:var(--ink2);max-width:760px;margin:0 0 16px}
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;font-size:13px;color:var(--muted)}
 .flow span{border:1px solid var(--line2);padding:4px 10px;background:#fafbfc}
-.flow span.on{border-color:var(--accent);color:var(--accent);font-weight:600;background:#eef2f6}
+.flow span.on{border-color:#121212;color:#121212;font-weight:700;background:var(--brand)}
 .flow i{font-style:normal;color:#9aa5b1}
-button{font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:8px 16px;border-radius:2px}
-button:hover{background:var(--accent2)}
+button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border:1px solid #121212;background:var(--brand);color:#121212;padding:8px 16px;border-radius:2px}
+button:hover{background:#ffd12e}
 button.ghost{background:#fff;color:var(--ink2);border-color:var(--line2)}
 button.ghost:hover{background:#f0f2f4}
 #runBtn{font-size:15px;font-weight:600;padding:10px 26px}
 #runBtn:disabled{opacity:.55;cursor:wait}
-button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #121212;outline-offset:1px}
 #runbox{margin-top:18px;border:1px solid var(--line2);background:#fbfcfd}
 .term-head{display:flex;align-items:center;gap:6px;padding:7px 12px;border-bottom:1px solid var(--line);background:#f0f2f4;font-size:12px;color:var(--muted)}
 .tdot{display:none}
@@ -46,18 +46,18 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .term-body .prompt{color:var(--accent);margin-right:8px}
 .term-body .done{color:var(--ink);font-weight:600}
 .progress{height:3px;background:#e4e8ec}
-.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}
+.progress i{display:block;height:100%;width:0;background:var(--brand);transition:width .4s}
 .results[hidden],footer[hidden]{display:none!important}
 .results.reveal{animation:fadeIn .45s ease both}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line2);background:#fff;margin:24px 0 0}
 .stat{padding:16px 18px;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
-.stat b{display:block;font-size:28px;font-weight:600;font-family:Georgia,serif}
+.stat b{display:block;font-size:28px;font-weight:800}
 .stat span{font-size:12.5px;color:var(--muted)}
 .sHigh b{color:var(--high)}.sMed b{color:var(--med)}.sLow b{color:var(--low)}
 .insights{background:#fff;border:1px solid var(--line2);border-top:0;padding:20px 24px}
-.insights h2{font-family:Georgia,serif;font-size:20px;font-weight:600;margin:0 0 4px}
+.insights h2{font-weight:800;font-size:20px;font-weight:600;margin:0 0 4px}
 .insights .sub{color:var(--muted);font-size:13.5px;margin:0 0 16px}
 .charts{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
 .chart{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -69,11 +69,11 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .brow{display:grid;grid-template-columns:110px 1fr 28px;align-items:center;gap:10px;padding:4px 0;font-size:13px}
 .brow .lab{color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .btrack{height:12px;background:#eceff2}
-.bfill{height:100%;background:var(--accent)}
+.bfill{height:100%;background:#121212}
 .brow .val{text-align:right;font-weight:600}
 .trend{display:flex;align-items:flex-end;gap:28px;height:104px;padding-top:8px}
 .tcol{display:flex;flex-direction:column;align-items:center;gap:6px}
-.tbar{width:38px;background:var(--accent);position:relative;min-height:4px}
+.tbar{width:38px;background:var(--brand);border:1px solid #e3b800;position:relative;min-height:4px}
 .tbar b{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:13px}
 .tlab{font-size:12px;color:var(--muted)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
@@ -82,10 +82,10 @@ input[type=search]{flex:1;min-width:180px}
 .tabs{display:flex;gap:0;margin:16px 0 0;border-bottom:2px solid var(--line2)}
 .tabs button{background:none;border:0;color:var(--muted);padding:8px 16px;border-bottom:2px solid transparent;margin-bottom:-2px;border-radius:0}
 .tabs button:hover{color:var(--ink);background:none}
-.tabs button.on{color:var(--accent);font-weight:600;border-bottom-color:var(--accent)}
+.tabs button.on{color:#121212;font-weight:800;border-bottom-color:var(--brand)}
 #count{color:var(--muted);font-size:13px;padding:12px 0}
 .card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--line2);padding:14px 18px;margin:0 0 8px;cursor:pointer}
-.card:hover{border-color:var(--line2);border-left-color:var(--accent)}
+.card:hover{border-color:var(--line2);background:#fffdf4}
 .card.High{border-left-color:var(--high)}.card.Medium{border-left-color:#c98a1b}.card.Low{border-left-color:#7ba08f}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
 .badge{font-weight:600;padding:2px 8px;border:1px solid}
@@ -105,8 +105,8 @@ input[type=search]{flex:1;min-width:180px}
 .drow{display:grid;grid-template-columns:140px 1fr;gap:14px;padding:5px 0}
 .dlabel{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
 .drow p{margin:0;font-size:14px;color:var(--ink2)}
-.drow a{color:var(--accent)}
-.group{font-family:Georgia,serif;font-size:19px;font-weight:600;margin:24px 0 12px;display:flex;align-items:center;gap:10px}
+.drow a{color:#121212;text-decoration-color:var(--brand);text-decoration-thickness:3px}
+.group{font-weight:800;font-size:19px;font-weight:600;margin:24px 0 12px;display:flex;align-items:center;gap:10px}
 .gdot{width:9px;height:9px}
 .gHigh .gdot{background:var(--high)}.gMedium .gdot{background:#c98a1b}.gLow .gdot{background:#7ba08f}
 .gcount{font-size:13px;color:var(--muted);font-family:inherit}
@@ -115,15 +115,15 @@ input[type=search]{flex:1;min-width:180px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13.5px;padding:9px 18px;opacity:0;pointer-events:none;transition:opacity .25s}
 #toast.show{opacity:1}
 footer{max-width:1080px;margin:0 auto;padding:0 24px 36px}
-.foot-card{background:#fff;border:1px solid var(--line2);border-top:3px solid var(--accent);padding:18px 22px;color:var(--ink2);font-size:13.5px}
+.foot-card{background:var(--brand-soft);border:1px solid var(--line2);border-top:6px solid var(--brand);padding:18px 22px;color:var(--ink2);font-size:13.5px}
 .foot-title{display:block;font-weight:700;color:var(--ink);margin-bottom:6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line)}.charts{grid-template-columns:1fr}.chart{border-right:0}.drow{grid-template-columns:1fr;gap:2px}h1{font-size:27px}.head-meta{width:100%}.chip{border-bottom:1px solid var(--line)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <header><div class="head-in">
 <div class="brand">
-  <div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#1b3a5c" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="#1b3a5c" stroke="none"/><path d="M12 5.5a6.5 6.5 0 0 1 6.5 6.5"/><path d="M12 2.8a9.2 9.2 0 0 1 9.2 9.2"/><path d="M12 18.5A6.5 6.5 0 0 1 5.5 12"/><path d="M12 21.2A9.2 9.2 0 0 1 2.8 12"/></svg></div>
-  <div><div class="brand-name">GUM</div><div class="brand-sub">Department of Efficiency</div></div>
+  <div class="mark">G<span style="color:#ffd000">U</span>M</div>
+  <div><div class="brand-name">Gain Miles Assurance Consultants</div><div class="brand-sub">Department of Efficiency · Internal tool</div></div>
 </div>
 <span class="eyebrow"><i></i>Working prototype</span>
 <h1>Regulatory Update Monitor</h1>
@@ -229,13 +229,13 @@ function runMonitor(){const box=document.getElementById('runbox'),btn=document.g
 function countBy(fn){const m={};DATA.forEach(d=>{const k=fn(d);(Array.isArray(k)?k:[k]).forEach(x=>m[x]=(m[x]||0)+1)});return m}
 function bars(el,obj,colors){const max=Math.max(...Object.values(obj));
  document.getElementById(el).innerHTML=Object.entries(obj).map(([k,v])=>
- `<div class="brow"><span class="lab" title="${esc(k)}">${esc(k)}</span><div class="btrack"><div class="bfill" style="width:${v/max*100}%;background:${colors[k]||'#1b3a5c'}"></div></div><span class="val">${v}</span></div>`).join('')}
+ `<div class="brow"><span class="lab" title="${esc(k)}">${esc(k)}</span><div class="btrack"><div class="bfill" style="width:${v/max*100}%;background:${colors[k]||'#121212'}"></div></div><span class="val">${v}</span></div>`).join('')}
 (function(){const imp=countBy(d=>d.impact),tot=DATA.length;
  const cols={High:'#9b2226',Medium:'#c98a1b',Low:'#7ba08f'};let acc=0;const R=42,C=2*Math.PI*R;
  const segs=['High','Medium','Low'].map(k=>{const f=imp[k]/tot;const s=`<circle r="${R}" cx="55" cy="55" fill="none" stroke="${cols[k]}" stroke-width="17" stroke-dasharray="${f*C} ${C}" stroke-dashoffset="${-acc*C}" transform="rotate(-90 55 55)"/>`;acc+=f;return s}).join('');
  document.getElementById('chImpact').innerHTML=`<div class="donutwrap"><svg width="110" height="110" viewBox="0 0 110 110">${segs}<text x="55" y="52" text-anchor="middle" font-size="24" font-weight="800" fill="#1f2933">${tot}</text><text x="55" y="70" text-anchor="middle" font-size="10.5" fill="#616e7c">items</text></svg>
  <div class="legend">${['High','Medium','Low'].map(k=>`<div><i style="background:${cols[k]}"></i>${k} <b>${imp[k]}</b> (${Math.round(imp[k]/tot*100)}%)</div>`).join('')}</div></div>`;
- bars('chReg',countBy(d=>d.regulator),{MPFA:'#1b3a5c',SFC:'#5b7a99'});
+ bars('chReg',countBy(d=>d.regulator),{MPFA:'#121212',SFC:'#e3b800'});
  bars('chBiz',countBy(d=>d.business_lines),{});
  const mon=countBy(d=>d.date.slice(0,7)),keys=Object.keys(mon).sort(),max=Math.max(...Object.values(mon));
  const names={'09':'Sep','10':'Oct','11':'Nov','12':'Dec'};
