@@ -132,6 +132,40 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
   .tabs{display:flex}.tabs button{flex:1}
 }
 .empty{border:1.5px dashed #c9a227;background:#fffdf4;border-radius:16px;padding:28px;text-align:center;color:#444}.empty button{margin-top:10px;padding:9px 18px;border-radius:999px;border:0;background:#0b2a4a;color:#fff;cursor:pointer;font-weight:600}.none{color:#888;padding:4px 2px 14px}
+
+/* --- insights + presentation --- */
+.insights{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px 24px;margin-bottom:18px}
+.insights h2{margin:0 0 4px;font-size:19px}.insights .sub{color:var(--muted);font-size:13.5px;margin:0 0 18px}
+.charts{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.chart h3{margin:0 0 12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.brow{display:grid;grid-template-columns:86px 1fr 30px;gap:9px;align-items:center;font-size:13px;margin:8px 0}
+.brow .lab{font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btrack{height:14px;background:#edf1f7;border-radius:7px;overflow:hidden}.bfill{height:100%;border-radius:7px;transition:width .8s ease}
+.brow .val{text-align:right;font-weight:750;font-variant-numeric:tabular-nums}
+.donutwrap{display:flex;align-items:center;gap:14px}.legend{font-size:13px;line-height:2}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}
+.trend{display:flex;align-items:flex-end;gap:10px;height:118px;padding-top:8px}
+.tcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.tbar{width:100%;max-width:44px;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,#1092b8,var(--navy2));position:relative}
+.tbar b{position:absolute;top:-22px;left:0;right:0;text-align:center;font-size:13px}
+.tlab{font-size:12px;color:var(--muted);font-weight:600}
+@media(max-width:900px){.charts{grid-template-columns:1fr 1fr}}
+#presentBtn{background:linear-gradient(135deg,var(--gold),#a8841a);color:#fff;box-shadow:0 8px 18px -8px rgba(201,162,39,.7)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);background:var(--navy);color:#fff;padding:13px 22px;border-radius:12px;font-weight:650;box-shadow:0 16px 34px -10px rgba(7,26,51,.5);transition:transform .35s ease;z-index:200}
+#toast.show{transform:translate(-50%,0)}
+#stage{position:fixed;inset:0;z-index:150;background:linear-gradient(135deg,#071a33,var(--navy) 55%,#11457c);color:#fff;display:none;flex-direction:column;padding:5vh 7vw}
+#stage.on{display:flex}
+#stage .kicker{font-size:14px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#ffd970}
+#stage h2{font-size:clamp(34px,5.2vw,62px);line-height:1.12;margin:18px 0 26px;letter-spacing:-.015em}
+#stage ul{margin:0;padding-left:1.15em;font-size:clamp(19px,2.5vw,30px);line-height:1.75;color:#dbe7f4;max-width:1050px}
+#stage ul b{color:#fff}
+#stage .notes{margin-top:auto;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 18px;font-size:15.5px;line-height:1.6;color:#bcd0e6;display:none}
+#stage .notes.show{display:block}
+#stage .sfoot{display:flex;align-items:center;gap:16px;margin-top:22px;font-size:14px;color:#93aecb}
+#stage .sfoot button{background:rgba(255,255,255,.12);color:#fff}
+#sprog{flex:1;height:5px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}
+#sprog i{display:block;height:100%;background:var(--gold);transition:width .4s}
+#stimer{font-variant-numeric:tabular-nums;font-weight:750;color:#ffd970}
 </style></head><body>
 <header><div class="head-in">
 <div class="brand">
@@ -158,6 +192,14 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 <div class="stat sLow"><b>22</b><span>Low — archived, not pushed</span></div>
 <div class="stat sReg"><b>2 / 4</b><span>regulators live (MPFA, SFC)</span></div>
 </div>
+<section class="insights" aria-label="Data overview"><h2>At a glance — the 42-item reference run</h2>
+<p class="sub">Computed live from the embedded data below. Low items are archived and searchable, not pushed — that is why they are the majority.</p>
+<div class="charts">
+<div class="chart"><h3>Impact distribution</h3><div id="chImpact"></div></div>
+<div class="chart"><h3>By regulator</h3><div id="chReg"></div></div>
+<div class="chart"><h3>By business line</h3><div id="chBiz"></div></div>
+<div class="chart"><h3>Announcements by month</h3><div id="chMonth"></div></div>
+</div></section>
 <div class="bar">
 <button id="runBtn" aria-label="Run the monitor pipeline replay" onclick="runMonitor()">▶&nbsp; Run monitor</button>
 <select id="fReg" onchange="render()"><option value="">All regulators</option><option>MPFA</option><option>SFC</option></select>
@@ -165,11 +207,22 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 <select id="fBiz" onchange="render()"><option value="">All business lines</option></select>
 <input type="search" id="fQ" placeholder="Search titles, summaries…" oninput="render()">
 <button class="ghost" onclick="resetFilters()">Reset</button>
+<button id="presentBtn" onclick="startPresent()">&#9654; Presentation mode</button>
+<button onclick="copyDigest()">Copy alert digest</button>
+<button onclick="exportCSV()">Export filtered (CSV)</button>
 </div>
 <div id="runbox"></div>
 <div class="tabs"><button id="tabList" class="on" onclick="setView('list')">All announcements</button>
 <button id="tabDigest" onclick="setView('digest')">Alert digest (High → Low)</button></div>
 <div id="count"></div><div id="list"></div>
+<div id="stage" role="dialog" aria-label="Presentation mode">
+<div class="kicker" id="skick"></div><h2 id="stitle"></h2><ul id="sbullets"></ul>
+<div class="notes" id="snotes"></div>
+<div class="sfoot"><button onclick="stepSlide(-1)">&#8592; Prev</button><button onclick="stepSlide(1)">Next &#8594;</button>
+<button onclick="document.getElementById('snotes').classList.toggle('show')">Speaker notes (N)</button>
+<div id="sprog"><i></i></div><span id="scount"></span><span id="stimer">00:00 / 20:00</span>
+<button onclick="stopPresent()">Exit (Esc)</button></div></div>
+<div id="toast"></div>
 </main>
 <footer><div class="foot-card"><span class="foot-title">Honest coverage note</span>This prototype collects <b>MPFA</b> (What's New, press releases, circulars to intermediaries) and <b>SFC</b> circulars — 42 items after de-duplication, 2026-09-20 to 2026-12-21. The Insurance Authority (IA) returned HTTP 403 to the scripted client and was not bypassed; AMCM pages require JavaScript rendering. Both are designed for in the PRD — production route is an official feed / permission to poll, or a headless-browser collector run with the regulator's knowledge. Summaries are template-generated from titles (triage aids, not advice); every High item needs a human to read the original. Nothing is silently dropped: Low items stay searchable here, they are just not pushed at anyone.</div></footer>
 <script>
@@ -208,4 +261,67 @@ function runMonitor(){const box=document.getElementById('runbox'),btn=document.g
  const tb=box.querySelector('.term-body');steps.forEach((s,i)=>setTimeout(()=>{tb.innerHTML+=`<div class="line ${i===steps.length-1?'done':'active'}"><span class="prompt">${i===steps.length-1?'\u2713':'\u25b8'}</span>${s}</div>`;document.getElementById('pbar').style.width=((i+1)/steps.length*100)+'%';
   if(i===steps.length-1){btn.disabled=false;btn.textContent='▶ Run monitor';render()}},650*(i+1)))}
 render();
+
+/* --- insights charts (computed from DATA, nothing hard-coded) --- */
+function countBy(fn){const m={};DATA.forEach(d=>{const k=fn(d);(Array.isArray(k)?k:[k]).forEach(x=>m[x]=(m[x]||0)+1)});return m}
+function bars(el,obj,colors){const max=Math.max(...Object.values(obj));
+ document.getElementById(el).innerHTML=Object.entries(obj).map(([k,v])=>
+ `<div class="brow"><span class="lab" title="${esc(k)}">${esc(k)}</span><div class="btrack"><div class="bfill" style="width:${v/max*100}%;background:${colors[k]||'linear-gradient(90deg,var(--navy),var(--accent))'}"></div></div><span class="val">${v}</span></div>`).join('')}
+(function(){const imp=countBy(d=>d.impact),tot=DATA.length;
+ const cols={High:'#c81e1e',Medium:'#e8930c',Low:'#5b8a72'};let acc=0;const R=42,C=2*Math.PI*R;
+ const segs=['High','Medium','Low'].map(k=>{const f=imp[k]/tot;const s=`<circle r="${R}" cx="55" cy="55" fill="none" stroke="${cols[k]}" stroke-width="17" stroke-dasharray="${f*C} ${C}" stroke-dashoffset="${-acc*C}" transform="rotate(-90 55 55)"/>`;acc+=f;return s}).join('');
+ document.getElementById('chImpact').innerHTML=`<div class="donutwrap"><svg width="110" height="110" viewBox="0 0 110 110">${segs}<text x="55" y="52" text-anchor="middle" font-size="24" font-weight="800" fill="#0d1b2e">${tot}</text><text x="55" y="70" text-anchor="middle" font-size="10.5" fill="#64748f">items</text></svg>
+ <div class="legend">${['High','Medium','Low'].map(k=>`<div><i style="background:${cols[k]}"></i>${k} <b>${imp[k]}</b> (${Math.round(imp[k]/tot*100)}%)</div>`).join('')}</div></div>`;
+ bars('chReg',countBy(d=>d.regulator),{MPFA:'linear-gradient(90deg,#0a2547,#0e7c9c)',SFC:'linear-gradient(90deg,#c9a227,#e6c65c)'});
+ bars('chBiz',countBy(d=>d.business_lines),{});
+ const mon=countBy(d=>d.date.slice(0,7)),keys=Object.keys(mon).sort(),max=Math.max(...Object.values(mon));
+ const names={'09':'Sep','10':'Oct','11':'Nov','12':'Dec'};
+ document.getElementById('chMonth').innerHTML='<div class="trend">'+keys.map(k=>
+ `<div class="tcol"><div class="tbar" style="height:${mon[k]/max*78}px"><b>${mon[k]}</b></div><span class="tlab">${names[k.slice(5)]||k} ${k.slice(2,4)}</span></div>`).join('')+'</div>';
+})();
+/* --- copy digest + export --- */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
+function digestText(){const items=filtered();let out=`GUM Regulatory Alert Digest — ${items.length} item(s), window 2026-09-20 to 2026-12-21\n`;
+ ['High','Medium','Low'].forEach(l=>{const g=items.filter(d=>d.impact===l);out+=`\n== ${l.toUpperCase()} IMPACT (${g.length}) ==\n`;
+  g.forEach(d=>{out+=`\n[${d.date}] ${d.regulator} — ${d.title}\n  Business line: ${d.business_lines.join(', ')}\n  Why: ${d.impact_reason}\n  Action: ${d.suggested_action}\n  Source: ${d.url}\n`})});
+ return out+'\nNote: IA and AMCM are not collected yet (see coverage note). Summaries are triage aids; High items need a human to read the original.\n'}
+async function copyDigest(){const txt=digestText();
+ try{await navigator.clipboard.writeText(txt);toast('Alert digest copied — paste it into email or chat')}
+ catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();toast('Alert digest copied')}}
+function exportCSV(){const items=filtered();const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+ const rows=[['date','regulator','impact','business_lines','title','impact_reason','suggested_action','url'].join(',')]
+  .concat(items.map(d=>[d.date,d.regulator,d.impact,d.business_lines.join('; '),d.title,d.impact_reason,d.suggested_action,d.url].map(q).join(',')));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.join('\n')],{type:'text/csv'}));
+ a.download='regulatory-monitor-filtered.csv';a.click();URL.revokeObjectURL(a.href);toast(`Exported ${items.length} item(s) as CSV`)}
+/* --- presentation mode: 20-minute walkthrough --- */
+const SLIDES=[
+{k:'Regulatory Update Monitor · GUM',t:'What changed, who it touches, what to do next',b:['A working monitor for <b>MPFA + SFC</b> announcements, designed for IA and AMCM too','<b>42 real items</b> from 2026-09-20 to 2026-12-21 — nothing silently dropped','Every item: plain-English summary, business-line tag, impact rating <b>with a written reason</b>'],n:'Open with the one-liner. Say upfront: two regulators live, two designed-for — the gaps are on the last slides, not hidden. (~2 min)'},
+{k:'1 · The problem',t:'Manual watching does not scale — and misses are silent',b:['Four regulators, several feeds each, checked by hand by busy consultants','The cost is not reading — it is <b>not knowing something was published</b>','Routine noise (fund prices, appointments) buries the few items that change client advice','Users: MPF / ORSO / insurance consultants, Compliance, management'],n:'Name the users. The pain is silent misses plus noise, not lack of effort. (~3 min)'},
+{k:'2 · Product design',t:'Collect → tag → rate → route, with a human on High',b:['<b>Collect</b> public feeds, deduplicate across overlapping pages','<b>Tag</b> business line: MPF · ORSO · Insurance &amp; benefits · Macau','<b>Rate</b> High / Medium / Low — each with a reason a consultant can challenge','<b>Route</b>: High = same-day human review · Medium = weekly digest · Low = archived, searchable'],n:'Walk the proposed-process flowchart here. Stress: Low is archived, not deleted. (~4 min)'},
+{k:'3 · Live demo',t:'Run it, filter it, challenge a rating',b:['Press <b>Run monitor</b> — watch collect, dedupe, tag, rate, digest','Filter to <b>High</b>: 5 items, each flagged for human review','Open one card: why this rating, suggested action, link to the original','Switch to <b>Alert digest</b> and copy it — that is what lands in an inbox'],n:'Exit presentation mode (Esc) and do this live. Good High examples: SFC data-breach circular 15 Dec, MPF full portability 25 Nov. (~5 min)'},
+{k:'4 · Backtest',t:'Checked against three months of real announcements',b:['Hand-labelled all <b>42 items</b>: rating agreement <b>40 / 42</b>','Relevance precision <b>18 / 20 (90%)</b>; all <b>5 hand-labelled High</b> items caught','Two disagreements and one real miss are documented, not hidden','Caveat: title-level, self-labelled, n=42 — a smoke test, not proof'],n:'Be honest about the caveats before they ask. The miss: a fee-reduction item in the press but absent from the scraped feeds — a coverage lesson. (~3 min)'},
+{k:'5 · Gaps, honestly',t:'IA and AMCM are designed for, not yet collected',b:['<b>IA</b> returned HTTP 403 to the scripted client — respected, not bypassed','<b>AMCM</b> needs JavaScript rendering — headless-browser collector designed','Production route: official feed / permission to poll, or approved browser rendering','Summaries are template-based triage aids — <b>High always needs a human read</b>'],n:'Frame as a compliance choice: a regulator monitor must not scrape around a regulator. (~2 min)'},
+{k:'6 · Value',t:'Hours back, fewer silent misses',b:['Base case: <b>~9.5 hours saved per month</b> (range 2.9–21.1), payback in ~3–5 months','Bigger value: High items reach a human <b>the same day</b>, with the reason attached','Next: IA/AMCM coverage, full-text LLM summaries with citations, email digest'],n:'Close on value + next steps, then invite questions. (~1 min)'}
+];
+let slide=0,t0=null,timerInt=null;
+function showSlide(){const s=SLIDES[slide];
+ skick.textContent=s.k;stitle.textContent=s.t;
+ sbullets.innerHTML=s.b.map(x=>`<li>${x}</li>`).join('');
+ snotes.textContent='Speaker notes — '+s.n;
+ scount.textContent=(slide+1)+' / '+SLIDES.length;
+ document.querySelector('#sprog i').style.width=((slide+1)/SLIDES.length*100)+'%'}
+function stepSlide(d){slide=Math.min(SLIDES.length-1,Math.max(0,slide+d));showSlide()}
+function startPresent(){slide=0;showSlide();document.getElementById('stage').classList.add('on');
+ if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});
+ t0=Date.now();clearInterval(timerInt);
+ timerInt=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);
+  stimer.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')+' / 20:00'},500)}
+function stopPresent(){document.getElementById('stage').classList.remove('on');clearInterval(timerInt);
+ if(document.fullscreenElement)document.exitFullscreen()}
+document.addEventListener('keydown',e=>{if(!document.getElementById('stage').classList.contains('on'))return;
+ if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();stepSlide(1)}
+ else if(e.key==='ArrowLeft')stepSlide(-1);
+ else if(e.key==='Escape')stopPresent();
+ else if(e.key.toLowerCase()==='n')document.getElementById('snotes').classList.toggle('show')});
+document.getElementById('stage').addEventListener('click',e=>{if(e.target.closest('button'))return;stepSlide(1)});
 </script></body></html>
