@@ -1,0 +1,779 @@
+{
+  "generated": "2026-12-21 09:00",
+  "window_start": "2026-09-20",
+  "failures": [],
+  "items": [
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-21",
+      "title": "MPFA Chairman welcomes appointment of Chief Executive Officer of eMPF Platform Company Limited",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261221",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (appointment of chief executive); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Chairman welcomes appointment of Chief Executive Officer of eMPF Platform Company Limited\" on 2026-12-21 (press release). Tagged MPF; rated Low. Routine/recurring item (appointment of chief executive); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-12-15",
+      "title": "The November 2026 MPF constituent fund prices have been uploaded",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/monthly-fund-price/monthly-unit-prices-of-mpf-constituent-funds",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The November 2026 MPF constituent fund prices have been uploaded\" on 2026-12-15 (routine data update). Tagged MPF; rated Low. Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-12-15",
+      "title": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86",
+      "doc_type": "Circular",
+      "ref_no": "26EC86",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "High",
+      "relevant": true,
+      "impact_reason": "High because it concerns client-data protection duties.",
+      "confidence": "high",
+      "needs_human_review": true,
+      "summary": "SFC published \"Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches\" on 2026-12-15 (circular). Tagged MPF (via funds/investment); rated High. High because it concerns client-data protection duties.",
+      "suggested_action": "DoE to read the original within one business day and decide if clients need to be told."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-12-11",
+      "title": "Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
+      "doc_type": "Circular",
+      "ref_no": "26EC84",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP\" on 2026-12-11 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-10",
+      "title": "About 100 pension supervisors and regulators around the world participate in thematic workshop on eMPF™ Platform",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261210",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (thematic workshop); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"About 100 pension supervisors and regulators around the world participate in thematic workshop on eMPF™ Platform\" on 2026-12-10 (press release). Tagged MPF; rated Low. Routine/recurring item (thematic workshop); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-09",
+      "title": "MPFA Executive Director (Policy) elected as a Vice President of International Organisation of Pension Supervisors",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (election/appointment news); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Executive Director (Policy) elected as a Vice President of International Organisation of Pension Supervisors\" on 2026-12-09 (press release). Tagged MPF; rated Low. Routine/recurring item (election/appointment news); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-08",
+      "title": "2026 Global Forum on Private Pensions Opens",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (global forum); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"2026 Global Forum on Private Pensions Opens\" on 2026-12-08 (press release). Tagged MPF; rated Low. Routine/recurring item (global forum); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-12-06",
+      "title": "MPFA Chairman's Blog - Global experts gather in Hong Kong to advance retirement protection",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (blog); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Chairman's Blog - Global experts gather in Hong Kong to advance retirement protection\" on 2026-12-06 (press release). Tagged MPF; rated Low. Routine/recurring item (blog); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-12-04",
+      "title": "Circular to intermediaries SFC and HKMA joint product survey 2026",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC83",
+      "doc_type": "Circular",
+      "ref_no": "26EC83",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (survey 2026); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to intermediaries SFC and HKMA joint product survey 2026\" on 2026-12-04 (circular). Tagged MPF (via funds/investment); rated Low. Routine/recurring item (survey 2026); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-03",
+      "title": "MPFA welcomes court ruling on unregistered MPF marketing",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA welcomes court ruling on unregistered MPF marketing\" on 2026-12-03 (press release). Tagged MPF; rated Medium. Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-12-03",
+      "title": "Online Seminar on the Uncertificated Securities Market (USM) Regime",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82",
+      "doc_type": "Circular",
+      "ref_no": "26EC82",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Online Seminar on the Uncertificated Securities Market (USM) Regime\" on 2026-12-03 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-12-02",
+      "title": "The November 2026 Prescribed Savings Rate has been announced",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/prescribed-savings-rate/2026",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The November 2026 Prescribed Savings Rate has been announced\" on 2026-12-02 (routine data update). Tagged MPF; rated Low. Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-12-02",
+      "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "High",
+      "relevant": true,
+      "impact_reason": "High because it concerns client-data protection and scam/fraud warnings clients may ask about.",
+      "confidence": "high",
+      "needs_human_review": true,
+      "summary": "MPFA published \"HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches\" on 2026-12-02 (press release). Tagged MPF; rated High. High because it concerns client-data protection and scam/fraud warnings clients may ask about.",
+      "suggested_action": "MPF consultants + Compliance to read the original within one business day and decide if clients need to be told."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-12-02",
+      "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC81",
+      "doc_type": "Circular",
+      "ref_no": "26EC81",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (anti-money laundering) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials\" on 2026-12-02 (circular). Tagged MPF (via funds/investment); rated Medium. Relevant topic (anti-money laundering) but title shows no immediate rule/deadline change.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "MPF intermediaries circulars",
+      "date": "2026-11-30",
+      "title": "Heightening Vigilance Against Cybersecurity Risks and Continuously Strengthening Cybersecurity Resilience",
+      "url": "https://www.mpfa.org.hk/en/-/media/files/supervision/mpf-intermediaries/circulars/cir-20261130-e.pdf",
+      "doc_type": "Circular",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "High",
+      "relevant": true,
+      "impact_reason": "High because it concerns cybersecurity expectations for firms handling client data.",
+      "confidence": "high",
+      "needs_human_review": true,
+      "summary": "MPFA published \"Heightening Vigilance Against Cybersecurity Risks and Continuously Strengthening Cybersecurity Resilience\" on 2026-11-30 (circular). Tagged MPF; rated High. High because it concerns cybersecurity expectations for firms handling client data.",
+      "suggested_action": "MPF consultants + Compliance to read the original within one business day and decide if clients need to be told."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-11-25",
+      "title": "Phase One MPF Full Portability to commence on 21 December Trustees begin issuing notices to MPF scheme members",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "High",
+      "relevant": true,
+      "impact_reason": "High because it changes how members can move MPF benefits.",
+      "confidence": "high",
+      "needs_human_review": true,
+      "summary": "MPFA published \"Phase One MPF Full Portability to commence on 21 December Trustees begin issuing notices to MPF scheme members\" on 2026-11-25 (press release). Tagged MPF; rated High. High because it changes how members can move MPF benefits.",
+      "suggested_action": "MPF consultants + Compliance to read the original within one business day and decide if clients need to be told."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-11-23",
+      "title": "MPFA Releases the September 2026 Issue of the Mandatory Provident Fund Schemes Statistical Digest Quarterly Report",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (statistical digest); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Releases the September 2026 Issue of the Mandatory Provident Fund Schemes Statistical Digest Quarterly Report\" on 2026-11-23 (press release). Tagged MPF; rated Low. Routine/recurring item (statistical digest); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-11-20",
+      "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism (1) FATF Statement on High-Risk Jurisdictions subject to a Call for Action (2) FATF Statement on Jurisdictions under Increased Monitoring (3) Outcomes from the FATF Plenary, 28-30 October 2026",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC77",
+      "doc_type": "Circular",
+      "ref_no": "26EC77",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (anti-money laundering, fatf) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism (1) FATF Statement on High-Risk Jurisdictions subject to a Call for Action (2) FATF Statement on Jurisdictions under Increased Monitoring (3) Outcomes from the FATF Plenary, 28-30 October 2026\" on 2026-11-20 (circular). Tagged MPF (via funds/investment); rated Medium. Relevant topic (anti-money laundering, fatf) but title shows no immediate rule/deadline change.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-11-16",
+      "title": "The October 2026 MPF constituent fund prices have been uploaded",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/monthly-fund-price/monthly-unit-prices-of-mpf-constituent-funds",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The October 2026 MPF constituent fund prices have been uploaded\" on 2026-11-16 (routine data update). Tagged MPF; rated Low. Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-11-10",
+      "title": "MPFA visits the New Central Harbourfront construction site to promote eMPF to construction workers",
+      "url": "https://www.mpfa.org.hk/en/mpfa/corporate-events/media-and-stakeholder-activities/261110_chairman-construction-outreach",
+      "doc_type": "Event / outreach",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (outreach visits); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA visits the New Central Harbourfront construction site to promote eMPF to construction workers\" on 2026-11-10 (event / outreach). Tagged MPF; rated Low. Routine/recurring item (outreach visits); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-11-06",
+      "title": "Circular on Clearing Amendment Rules",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71",
+      "doc_type": "Circular",
+      "ref_no": "26EC71",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular on Clearing Amendment Rules\" on 2026-11-06 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-11-03",
+      "title": "MPFA briefs the Legislative Council and labour unions on Phase One of MPF Full Portability",
+      "url": "https://www.mpfa.org.hk/en/mpfa/corporate-events/media-and-stakeholder-activities/2026_full-port_phase-1",
+      "doc_type": "Event / outreach",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Important topic (changes how members can move MPF benefits) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA briefs the Legislative Council and labour unions on Phase One of MPF Full Portability\" on 2026-11-03 (event / outreach). Tagged MPF; rated Medium. Important topic (changes how members can move MPF benefits) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-11-03",
+      "title": "The October 2026 Prescribed Savings Rate has been announced",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/prescribed-savings-rate/2026",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The October 2026 Prescribed Savings Rate has been announced\" on 2026-11-03 (routine data update). Tagged MPF; rated Low. Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-11-03",
+      "title": "eMPF: Reshaping the MPF Ecosystem in a New Digital Era",
+      "url": "https://www.mpfa.org.hk/en/mpfa/corporate-events/media-and-stakeholder-activities/261102-03_hong-kong-fintech-week-x-startmeuphk-2026",
+      "doc_type": "Event / outreach",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"eMPF: Reshaping the MPF Ecosystem in a New Digital Era\" on 2026-11-03 (event / outreach). Tagged MPF; rated Medium. Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-30",
+      "title": "MPFA visits Hong Chi Pinehill Village to promote eMPF to Hong Chi Association trainees",
+      "url": "https://www.mpfa.org.hk/en/mpfa/corporate-events/media-and-stakeholder-activities/261030_hong-chi-association",
+      "doc_type": "Event / outreach",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (outreach visits); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA visits Hong Chi Pinehill Village to promote eMPF to Hong Chi Association trainees\" on 2026-10-30 (event / outreach). Tagged MPF; rated Low. Routine/recurring item (outreach visits); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-10-30",
+      "title": "Circular to intermediaries HKEX annual rehearsal for trading system recovery",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70",
+      "doc_type": "Circular",
+      "ref_no": "26EC70",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to intermediaries HKEX annual rehearsal for trading system recovery\" on 2026-10-30 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-10-28",
+      "title": "Supplemental circular to management companies of SFC-authorised funds on liquidity risk management",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67",
+      "doc_type": "Circular",
+      "ref_no": "26EC67",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (fund) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Supplemental circular to management companies of SFC-authorised funds on liquidity risk management\" on 2026-10-28 (circular). Tagged MPF (via funds/investment); rated Medium. Relevant topic (fund) but title shows no immediate rule/deadline change.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-10-28",
+      "title": "Circular to applicants seeking SFC authorisation of unit trusts and mutual funds - Launch of a new Fund Authorisation Simple Track (FASTrack)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC68",
+      "doc_type": "Circular",
+      "ref_no": "26EC68",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (fund) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to applicants seeking SFC authorisation of unit trusts and mutual funds - Launch of a new Fund Authorisation Simple Track (FASTrack)\" on 2026-10-28 (circular). Tagged MPF (via funds/investment); rated Medium. Relevant topic (fund) but title shows no immediate rule/deadline change.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-10-27",
+      "title": "MPFA reminds occupational retirement scheme administrators and employers of importance in complying with statutory audit obligations",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF",
+        "ORSO"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (mpf, retirement, employer) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA reminds occupational retirement scheme administrators and employers of importance in complying with statutory audit obligations\" on 2026-10-27 (press release). Tagged MPF, ORSO; rated Medium. Relevant topic (mpf, retirement, employer) but title shows no immediate rule/deadline change.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-25",
+      "title": "MPFA Chairman's Blog - A New Chapter for MPF Full Portability",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Important topic (changes how members can move MPF benefits) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Chairman's Blog - A New Chapter for MPF Full Portability\" on 2026-10-25 (press release). Tagged MPF; rated Medium. Important topic (changes how members can move MPF benefits) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-21",
+      "title": "MPFA shares latest MPF developments at ASHK Conference",
+      "url": "https://www.mpfa.org.hk/en/mpfa/corporate-events/media-and-stakeholder-activities/261021_ashk-asian-actuarial-conference",
+      "doc_type": "Event / outreach",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA shares latest MPF developments at ASHK Conference\" on 2026-10-21 (event / outreach). Tagged MPF; rated Medium. Relevant topic (mpf) but title shows no immediate rule/deadline change.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-15",
+      "title": "The September 2026 MPF constituent fund prices have been uploaded",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/monthly-fund-price/monthly-unit-prices-of-mpf-constituent-funds",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The September 2026 MPF constituent fund prices have been uploaded\" on 2026-10-15 (routine data update). Tagged MPF; rated Low. Routine/recurring item (fund prices have been uploaded); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-10-13",
+      "title": "MPFA and eMPF Company Chairman encourages employers to take a long-term view to strengthen employees’ retirement protection",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (encourages employers); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA and eMPF Company Chairman encourages employers to take a long-term view to strengthen employees’ retirement protection\" on 2026-10-13 (press release). Tagged MPF; rated Low. Routine/recurring item (encourages employers); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-10-13",
+      "title": "Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC62",
+      "doc_type": "Circular",
+      "ref_no": "26EC62",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities\" on 2026-10-13 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-10-13",
+      "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Anti-Money Laundering and Counter-Financing of Terrorism Webinar",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC64",
+      "doc_type": "Circular",
+      "ref_no": "26EC64",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (anti-money laundering) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Anti-Money Laundering and Counter-Financing of Terrorism Webinar\" on 2026-10-13 (circular). Tagged MPF (via funds/investment); rated Medium. Relevant topic (anti-money laundering) but title shows no immediate rule/deadline change.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-10-06",
+      "title": "MPFA releases provisional data on MPF investment returns",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Relevant topic (mpf, investment) but title shows no immediate rule/deadline change.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA releases provisional data on MPF investment returns\" on 2026-10-06 (press release). Tagged MPF; rated Medium. Relevant topic (mpf, investment) but title shows no immediate rule/deadline change.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-05",
+      "title": "The September 2026 Prescribed Savings Rate has been announced",
+      "url": "https://www.mpfa.org.hk/en/info-centre/fund-information/prescribed-savings-rate/2026",
+      "doc_type": "Routine data update",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "confidence": "high",
+      "needs_human_review": false,
+      "summary": "MPFA published \"The September 2026 Prescribed Savings Rate has been announced\" on 2026-10-05 (routine data update). Tagged MPF; rated Low. Routine/recurring item (prescribed savings rate); no rule change indicated in title.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "What's New",
+      "date": "2026-10-04",
+      "title": "MPFA Chairman's blog - eMPF™ launches one-stop MPF Account Information Enquiry Service",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Important topic (eMPF service change affecting administration) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "MPFA published \"MPFA Chairman's blog - eMPF™ launches one-stop MPF Account Information Enquiry Service\" on 2026-10-04 (press release). Tagged MPF; rated Medium. Important topic (eMPF service change affecting administration) but this is commentary/outreach, not the operative rule - track, do not escalate yet.",
+      "suggested_action": "MPF consultants + Compliance to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-09-30",
+      "title": "Circular to Intermediaries Roadmap for Implementing the Hong Kong Investor Identification Regime for the Exchange-traded Derivatives Market",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+      "doc_type": "Circular",
+      "ref_no": "26EC61",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Circular with no strong GUM topic signal in title; human skim to confirm.",
+      "confidence": "low",
+      "needs_human_review": true,
+      "summary": "SFC published \"Circular to Intermediaries Roadmap for Implementing the Hong Kong Investor Identification Regime for the Exchange-traded Derivatives Market\" on 2026-09-30 (circular). Tagged MPF (via funds/investment); rated Medium. Circular with no strong GUM topic signal in title; human skim to confirm.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-09-30",
+      "title": "Circular to intermediaries Obtaining client consent under the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+      "doc_type": "Circular",
+      "ref_no": "26EC60",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Medium",
+      "relevant": true,
+      "impact_reason": "Circular with no strong GUM topic signal in title; human skim to confirm.",
+      "confidence": "low",
+      "needs_human_review": true,
+      "summary": "SFC published \"Circular to intermediaries Obtaining client consent under the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM)\" on 2026-09-30 (circular). Tagged MPF (via funds/investment); rated Medium. Circular with no strong GUM topic signal in title; human skim to confirm.",
+      "suggested_action": "DoE to skim in the weekly digest; escalate only if a deadline or client impact appears."
+    },
+    {
+      "regulator": "SFC",
+      "source_page": "Circulars (e-Distribution)",
+      "date": "2026-09-30",
+      "title": "Securities and Futures Commission & Securities Commission Malaysia Memorandum of Understanding on Simplified Dual IPO Listing Framework Circular on the Single Submission Arrangement for Dual Listings in Hong Kong and Malaysia",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59",
+      "doc_type": "Circular",
+      "ref_no": "26EC59",
+      "business_lines": [
+        "MPF (via funds/investment)"
+      ],
+      "impact": "Low",
+      "relevant": false,
+      "impact_reason": "SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "confidence": "medium",
+      "needs_human_review": false,
+      "summary": "SFC published \"Securities and Futures Commission & Securities Commission Malaysia Memorandum of Understanding on Simplified Dual IPO Listing Framework Circular on the Single Submission Arrangement for Dual Listings in Hong Kong and Malaysia\" on 2026-09-30 (circular). Tagged MPF (via funds/investment); rated Low. SFC market-infrastructure/listing topic with no clear MPF-fund or client-advice impact for GUM.",
+      "suggested_action": "No action; archived for search. Included so nothing is silently dropped."
+    },
+    {
+      "regulator": "MPFA",
+      "source_page": "Press releases",
+      "date": "2026-09-28",
+      "title": "Enhanced measures to protect MPF scheme members Combat false early withdrawal of MPF",
+      "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+      "doc_type": "Press release",
+      "business_lines": [
+        "MPF"
+      ],
+      "impact": "High",
+      "relevant": true,
+      "impact_reason": "High because it concerns fraud-control measures affecting members, including false early withdrawal.",
+      "confidence": "high",
+      "needs_human_review": true,
+      "summary": "MPFA published \"Enhanced measures to protect MPF scheme members Combat false early withdrawal of MPF\" on 2026-09-28 (press release). Tagged MPF; rated High. High because it concerns fraud-control measures affecting members, including false early withdrawal.",
+      "suggested_action": "MPF consultants + Compliance to read the original within one business day and decide if clients need to be told."
+    }
+  ]
+}

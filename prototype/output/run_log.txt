@@ -1,0 +1,9 @@
+[2026-12-21T08:59:57] Window: 2026-09-20 to 2026-12-21 (92 days)
+[2026-12-21T08:59:58] MPFA What's New page 0: 30 rows, oldest 2026-03-29
+[2026-12-21T08:59:58] MPFA What's New: 15 items in window
+[2026-12-21T09:00:00] MPFA Press releases page 0: 30 rows, oldest 2026-06-11
+[2026-12-21T09:00:00] MPFA Press releases: 15 items in window
+[2026-12-21T09:00:03] MPFA circulars page: 1 circulars since 2026-09-20
+[2026-12-21T09:00:03] MPFA circulars: 1 items in window
+[2026-12-21T09:00:06] SFC circulars page 0: 30 rows (total 51), oldest 2026-06-05
+[2026-12-21T09:00:06] SFC circulars: 15 items in window
