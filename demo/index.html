@@ -9,7 +9,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:Gotham,"Noto San
 .topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .topbar-in{max-width:1200px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:20px;min-height:72px}
 .logo{display:flex;align-items:center;gap:3px;flex:0 0 auto;text-decoration:none}
-.logo svg{width:44px;height:44px;display:block;flex:0 0 auto}
+.logo svg{width:79px;height:44px;display:block;flex:0 0 auto}
 .topbar .co{line-height:1.3}
 .topbar .co b{display:block;font-size:15px;letter-spacing:.02em}
 .topbar .co span{font-size:12px;color:var(--muted)}
@@ -127,15 +127,33 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 .foot-card{background:#121212;border-radius:16px;padding:28px 34px;color:#e9e9e9;font-size:14px;line-height:1.7}
 .foot-card b{color:var(--brand)}
 .foot-title{display:block;font-weight:900;color:var(--brand);margin-bottom:8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.charts{grid-template-columns:1fr}.drow{grid-template-columns:1fr;gap:2px}h1{font-size:31px}.head-in{padding:34px 20px 30px}.runhero,.insights{padding:24px 20px}.topbar .co{display:none}.logo svg{width:38px;height:38px}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.charts{grid-template-columns:1fr}.drow{grid-template-columns:1fr;gap:2px}h1{font-size:31px}.head-in{padding:34px 20px 30px}.runhero,.insights{padding:24px 20px}.topbar .co{display:none}.logo svg{width:68px;height:38px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Pixel collage accents, after the official site hero */
+header{position:relative;overflow:hidden}
+.head-in{position:relative}
+.head-in>*{position:relative;z-index:1}
+.pix-deco{position:absolute;right:6px;top:18px;width:300px;height:190px;z-index:0;pointer-events:none}
+.runhero{position:relative;overflow:hidden}
+.runhero>*{position:relative;z-index:1}
+.pix-deco2{position:absolute;right:18px;bottom:14px;width:150px;height:92px;z-index:0;pointer-events:none;opacity:.95}
+@media(max-width:1120px){.pix-deco{opacity:.35;right:-70px}}
+@media(max-width:760px){.pix-deco{display:none}.pix-deco2{opacity:.3;right:-40px}}
 </style></head><body>
 <div class="topbar"><div class="topbar-in">
-<a class="logo" href="#" aria-label="GUM"><svg viewBox="0 0 44 44" role="img" aria-label="G"><circle cx="22" cy="22" r="22" fill="#ffd000"/><path d="M16 8h12v4h-12ZM12 12h4v4h-4ZM28 12h4v4h-4ZM12 16h4v4h-4ZM12 20h4v4h-4ZM20 20h12v4h-12ZM12 24h4v4h-4ZM28 24h4v4h-4ZM12 28h4v4h-4ZM28 28h4v4h-4ZM16 32h12v4h-12Z" fill="#000"/></svg><svg viewBox="0 0 44 44" role="img" aria-label="U"><circle cx="22" cy="22" r="22" fill="#ffd000"/><path d="M12 8h4v4h-4ZM28 8h4v4h-4ZM12 12h4v4h-4ZM28 12h4v4h-4ZM12 16h4v4h-4ZM28 16h4v4h-4ZM12 20h4v4h-4ZM28 20h4v4h-4ZM12 24h4v4h-4ZM28 24h4v4h-4ZM12 28h4v4h-4ZM28 28h4v4h-4ZM16 32h12v4h-12Z" fill="#000"/></svg><svg viewBox="0 0 44 44" role="img" aria-label="M"><circle cx="22" cy="22" r="22" fill="#ffd000"/><path d="M12 8h4v4h-4ZM28 8h4v4h-4ZM12 12h8v4h-8ZM24 12h8v4h-8ZM12 16h4v4h-4ZM20 16h4v4h-4ZM28 16h4v4h-4ZM12 20h4v4h-4ZM20 20h4v4h-4ZM28 20h4v4h-4ZM12 24h4v4h-4ZM28 24h4v4h-4ZM12 28h4v4h-4ZM28 28h4v4h-4ZM12 32h4v4h-4ZM28 32h4v4h-4Z" fill="#000"/></svg></a>
+<a class="logo" href="#" aria-label="GUM"><svg xmlns="http://www.w3.org/2000/svg" width="129" height="72" fill="none" viewBox="0 0 129 72" role="img" aria-label="GUM"><g clip-path="url(#gum-logo-clip)"><path fill="#FFD000" d="M46.223 35.999c0 9.665-8.06 17.498-17.999 17.498S10.223 45.664 10.223 36 18.283 18.5 28.22 18.5c9.94 0 17.999 7.836 17.999 17.499M82.224 35.999c0 9.665-8.06 17.498-17.999 17.498S46.227 45.662 46.227 36 54.284 18.5 64.223 18.5 82.22 26.336 82.22 35.999"/><path fill="#FFD000" d="M118.223 35.999c0 9.665-8.06 17.498-17.999 17.498S82.223 45.662 82.223 36 90.283 18.5 100.22 18.5s17.999 7.836 17.999 17.499"/><path fill="#000" d="M94.822 30.75h-3.6v14h3.6zM94.824 27.248v3.502h3.6v14h3.601v-14l3.599-.003V44.75h3.6V27.248zM58.822 27.25h-3.6v14h3.6zM69.625 41.25h-10.8v3.5h10.8zM73.22 27.25h-3.599v14h3.6zM22.822 30.75h-3.6v10.5h3.6zM33.625 27.25h-10.8v3.5h10.8zM33.625 41.25h-10.8v3.5h10.8z"/><path fill="#000" d="M26.422 34.25v3.502h7.2v3.499h3.6V34.25z"/></g><defs><clipPath id="gum-logo-clip"><path fill="#fff" d="M10.223 18.5h108v35h-108z"/></clipPath></defs></svg></a>
 <div class="co"><b>Gain Miles Assurance Consultants</b><span>Department of Efficiency &middot; Internal tool</span></div>
 <nav class="topnav" aria-label="Page sections"><a href="#run-monitor" data-nav="run-monitor" class="on">Run monitor</a><a href="#overview" data-nav="overview">Overview</a><a href="#announcements" data-nav="announcements">Announcements</a><a href="#alert-digest" data-nav="alert-digest">Alert digest</a></nav>
 </div></div>
-<header><div class="head-in">
+<header><div class="head-in"><svg class="pix-deco" viewBox="0 0 300 190" aria-hidden="true" focusable="false">
+<circle cx="238" cy="42" r="26" fill="#ffd000"/><rect x="226" y="34" width="6" height="8" fill="#121212"/><rect x="244" y="34" width="6" height="8" fill="#121212"/><rect x="228" y="50" width="6" height="5" fill="#121212"/><rect x="234" y="55" width="14" height="5" fill="#121212"/><rect x="248" y="50" width="6" height="5" fill="#121212"/>
+<circle cx="282" cy="92" r="19" fill="#ffd000"/><rect x="273" y="86" width="5" height="6" fill="#121212"/><rect x="286" y="86" width="5" height="6" fill="#121212"/><rect x="275" y="98" width="5" height="4" fill="#121212"/><rect x="280" y="102" width="10" height="4" fill="#121212"/><rect x="290" y="98" width="5" height="4" fill="#121212"/>
+<g fill="#fff"><rect x="150" y="118" width="58" height="18"/><rect x="162" y="104" width="30" height="16"/><rect x="142" y="126" width="74" height="12"/></g>
+<circle cx="96" cy="52" r="13" fill="#ffd000"/><circle cx="126" cy="82" r="8" fill="#ffd000"/><circle cx="70" cy="96" r="6" fill="#ffd000"/>
+<g><circle cx="196" cy="146" r="27" fill="#fff" stroke="#121212" stroke-width="7"/><path d="M196 146 L196 119 A27 27 0 0 1 220 158 Z" fill="#ffd000"/><rect x="214" y="164" width="10" height="26" fill="#ffd000" stroke="#121212" stroke-width="4" transform="rotate(-42 219 177)"/></g>
+<g fill="#121212"><rect x="42" y="28" width="6" height="6"/><rect x="54" y="28" width="6" height="6"/><rect x="42" y="40" width="6" height="6"/></g>
+</svg>
 <span class="eyebrow">Working prototype</span>
 <h1>Regulatory Update Monitor</h1>
 <p class="lede">Watching Hong Kong and Macau regulators so consultants, Compliance and management see what changed, which business line it touches, and what to do next &mdash; nothing silently dropped, every rating explained.</p>
@@ -149,7 +167,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 </div>
 </div></header>
 <main>
-<section class="runhero" id="run-monitor" aria-label="Run the monitor">
+<section class="runhero" id="run-monitor" aria-label="Run the monitor"><svg class="pix-deco2" viewBox="0 0 150 92" aria-hidden="true" focusable="false"><circle cx="112" cy="34" r="24" fill="#ffd000"/><rect x="101" y="27" width="6" height="7" fill="#121212"/><rect x="118" y="27" width="6" height="7" fill="#121212"/><rect x="103" y="42" width="6" height="5" fill="#121212"/><rect x="109" y="47" width="13" height="5" fill="#121212"/><rect x="122" y="42" width="6" height="5" fill="#121212"/><g fill="#fff6d5"><rect x="18" y="58" width="48" height="14"/><rect x="28" y="47" width="24" height="13"/><rect x="12" y="65" width="60" height="10"/></g><circle cx="58" cy="24" r="9" fill="#ffd000"/><circle cx="82" cy="70" r="6" fill="#ffd000"/></svg>
 <span class="eyebrow2">Start here</span>
 <h2>Run the monitor</h2>
 <p>One click replays the full pipeline on the 42-item reference run: collect from MPFA and SFC, deduplicate, tag business lines, rate impact with a written reason, and build the alert digest. IA and AMCM boundaries are logged, not bypassed.</p>
