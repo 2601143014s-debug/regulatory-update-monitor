@@ -13,10 +13,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:Gotham,"Noto San
 .topbar .co{line-height:1.3}
 .topbar .co b{display:block;font-size:15px;letter-spacing:.02em}
 .topbar .co span{font-size:12px;color:var(--muted)}
-.topnav{margin-left:auto;display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--ink2);white-space:nowrap}
-.topnav span{padding:6px 0;border-bottom:3px solid transparent}
-.topnav span.on{border-bottom-color:var(--brand);color:#000}
-@media(max-width:900px){.topnav{display:none}}
+.topnav{margin-left:auto;display:flex;gap:6px;font-size:14px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.topnav a{color:inherit;text-decoration:none;padding:7px 12px;border-bottom:3px solid transparent;border-radius:100px 100px 0 0;transition:background .15s,color .15s,border-color .15s}
+.topnav a:hover{background:var(--cream);color:#000}
+.topnav a.on{border-bottom-color:var(--brand);color:#000;font-weight:800}
+.topnav a:focus-visible{outline:3px solid #121212;outline-offset:2px}
+html{scroll-behavior:smooth}
+#run-monitor,#overview,#announcements,#alert-digest{scroll-margin-top:92px}
+@media(max-width:900px){.topbar-in{flex-wrap:wrap;gap:8px 14px;padding:10px 16px}.topnav{order:3;width:100%;margin-left:0;overflow-x:auto;overflow-y:hidden;padding-bottom:2px;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.topnav a{flex:0 0 auto;padding:6px 10px}}
 /* Hero, like official cream section */
 header{background:var(--cream);border-bottom:1px solid #f0e3ac}
 .head-in{max-width:1200px;margin:0 auto;padding:48px 24px 40px}
@@ -129,7 +133,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 <div class="topbar"><div class="topbar-in">
 <a class="logo" href="#" aria-label="GUM"><span class="disc">G</span><span class="disc">U</span><span class="disc">M</span></a>
 <div class="co"><b>Gain Miles Assurance Consultants</b><span>Department of Efficiency &middot; Internal tool</span></div>
-<nav class="topnav"><span class="on">Regulatory Monitor</span><span>MPF</span><span>Employee Benefits</span><span>Compliance</span></nav>
+<nav class="topnav" aria-label="Page sections"><a href="#run-monitor" data-nav="run-monitor" class="on">Run monitor</a><a href="#overview" data-nav="overview">Overview</a><a href="#announcements" data-nav="announcements">Announcements</a><a href="#alert-digest" data-nav="alert-digest">Alert digest</a></nav>
 </div></div>
 <header><div class="head-in">
 <span class="eyebrow">Working prototype</span>
@@ -145,7 +149,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 </div>
 </div></header>
 <main>
-<section class="runhero" aria-label="Run the monitor">
+<section class="runhero" id="run-monitor" aria-label="Run the monitor">
 <span class="eyebrow2">Start here</span>
 <h2>Run the monitor</h2>
 <p>One click replays the full pipeline on the 42-item reference run: collect from MPFA and SFC, deduplicate, tag business lines, rate impact with a written reason, and build the alert digest. IA and AMCM boundaries are logged, not bypassed.</p>
@@ -154,7 +158,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 <div id="runbox"><div class="term-head"><span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span><span class="term-title">regulatory-monitor &mdash; run log</span></div><div class="term-body"><div class="line active"><span class="prompt">&#9656;</span>Ready &mdash; press <b>Run monitor</b> to replay collect &#8594; dedupe &#8594; tag &#8594; rate &#8594; digest on 42 announcements (MPFA 27 + SFC 15).</div></div></div>
 </section>
 <div id="results" class="results" hidden aria-hidden="true">
-<div class="stats">
+<div class="stats" id="overview">
 <div class="stat"><b id="sTotal">42</b><span>announcements collected</span></div>
 <div class="stat sHigh"><b>5</b><span>High impact — human review</span></div>
 <div class="stat sMed"><b>15</b><span>Medium impact — weekly digest</span></div>
@@ -169,7 +173,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 <div class="chart"><h3>By business line</h3><div id="chBiz"></div></div>
 <div class="chart"><h3>Announcements by month</h3><div id="chMonth"></div></div>
 </div></section>
-<div class="bar">
+<div class="bar" id="announcements">
 <select id="fReg" onchange="render()"><option value="">All regulators</option><option>MPFA</option><option>SFC</option></select>
 <select id="fImp" onchange="render()"><option value="">All impact levels</option><option>High</option><option>Medium</option><option>Low</option></select>
 <select id="fBiz" onchange="render()"><option value="">All business lines</option></select>
@@ -178,7 +182,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px 24px 44px}
 <button onclick="copyDigest()">Copy alert digest</button>
 <button onclick="exportCSV()">Export filtered (CSV)</button>
 </div>
-<div class="tabs"><button id="tabList" class="on" onclick="setView('list')">All announcements</button>
+<div class="tabs" id="alert-digest"><button id="tabList" class="on" onclick="setView('list')">All announcements</button>
 <button id="tabDigest" onclick="setView('digest')">Alert digest (High → Low)</button></div>
 <div id="count"></div><div id="list"></div>
 </div><!-- /results -->
@@ -215,23 +219,48 @@ const steps=['Collecting announcements from MPFA (What’s New, press releases, 
 'Rating impact High / Medium / Low with a written reason for each…',
 'Flagging High and low-confidence items for human review…',
 'Building alert digest. Done — 5 High, 15 Medium, 22 Low.'];
-let hasRun=false;
+let hasRun=false,isRunning=false,pendingNav=null;
 function setResultsVisible(show){
  const r=document.getElementById('results'),f=document.getElementById('coverageFooter');
  [r,f].forEach(el=>{el.hidden=!show;el.setAttribute('aria-hidden',String(!show));
   el.classList.remove('reveal');if(show){void el.offsetWidth;el.classList.add('reveal')}});
  document.body.classList.toggle('has-results',show)}
-function runMonitor(){const box=document.getElementById('runbox'),btn=document.getElementById('runBtn');
+function runMonitor(){const box=document.getElementById('runbox'),btn=document.getElementById('runBtn');isRunning=true;
  setResultsVisible(false); /* replay: hide data again while running */
  const flow=[...document.querySelectorAll('.runhero .flow span')];flow.forEach(x=>x.classList.remove('on'));
  box.style.display='block';box.innerHTML='<div class="term-head"><span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span><span class="term-title">regulatory-monitor \u2014 run log</span></div><div class="term-body"></div><div class="progress"><i id="pbar"></i></div>';btn.disabled=true;btn.textContent='Running…';
  list.innerHTML='';count.textContent='';
  const tb=box.querySelector('.term-body');steps.forEach((s,i)=>setTimeout(()=>{tb.innerHTML+=`<div class="line ${i===steps.length-1?'done':'active'}"><span class="prompt">${i===steps.length-1?'\u2713':'\u25b8'}</span>${s}</div>`;document.getElementById('pbar').style.width=((i+1)/steps.length*100)+'%';
   const fi=Math.min(flow.length-1,Math.floor(i/steps.length*flow.length));flow.forEach((x,j)=>x.classList.toggle('on',j<=fi));
-  if(i===steps.length-1){btn.disabled=false;btn.textContent='\u21bb Run again';hasRun=true;render();setResultsVisible(true);
-   setTimeout(()=>document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'}),450)}},650*(i+1)))}
+  if(i===steps.length-1){btn.disabled=false;btn.textContent='\u21bb Run again';hasRun=true;isRunning=false;render();setResultsVisible(true);
+   const dest=pendingNav;pendingNav=null;
+   setTimeout(()=>{if(dest){goToSection(dest)}else{document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})}},450)}},650*(i+1)))}
 /* initial state: header + Run monitor only; data renders/reveals after a run */
 
+
+/* --- top navigation: anchors to page modules, auto-run before data sections --- */
+function setActiveNav(id){document.querySelectorAll('.topnav a').forEach(a=>a.classList.toggle('on',a.dataset.nav===id))}
+function goToSection(id){
+ if(id==='announcements')setView('list');
+ if(id==='alert-digest')setView('digest');
+ const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+ setActiveNav(id);
+ if(history.replaceState)history.replaceState(null,'','#'+id);
+}
+document.querySelectorAll('.topnav a').forEach(a=>a.addEventListener('click',e=>{
+ e.preventDefault();const id=a.dataset.nav;setActiveNav(id);
+ if(id==='run-monitor'){pendingNav=null;goToSection(id);return}
+ if(!hasRun||isRunning){pendingNav=id;
+   document.getElementById('run-monitor').scrollIntoView({behavior:'smooth',block:'start'});
+   if(!isRunning){toast('Running the monitor first — then taking you to '+a.textContent);runMonitor()}
+   return}
+ goToSection(id);
+}));
+/* scroll-spy highlight */
+(function(){const ids=['run-monitor','overview','announcements','alert-digest'];
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setActiveNav(en.target.id)})},
+  {rootMargin:'-30% 0px -55% 0px'});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)})})();
 /* --- insights charts (computed from DATA, nothing hard-coded) --- */
 function countBy(fn){const m={};DATA.forEach(d=>{const k=fn(d);(Array.isArray(k)?k:[k]).forEach(x=>m[x]=(m[x]||0)+1)});return m}
 function bars(el,obj,colors){const max=Math.max(...Object.values(obj));
