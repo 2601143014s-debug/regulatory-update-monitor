@@ -141,11 +141,19 @@ header{position:relative;overflow:hidden}
 .runhero>*{position:relative;z-index:1}
 .pix-deco2{position:absolute;right:18px;bottom:14px;width:150px;height:92px;z-index:0;pointer-events:none;opacity:.95}
 /* Yellow-circle pixel icon strip, like the official site service row */
-.icon-strip{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:22px 4px 2px;padding:18px 28px;background:#fff;border-radius:16px;box-shadow:0 2px 14px rgba(18,18,18,.05)}
+.icon-strip{display:flex;justify-content:space-between;align-items:stretch;gap:8px;margin:22px 4px 2px;padding:14px 18px;background:#fff;border-radius:16px;box-shadow:0 2px 14px rgba(18,18,18,.05)}
+.quick{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:9px;padding:12px 6px 10px;border:2px solid transparent;border-radius:14px;background:none;font:inherit;cursor:pointer;color:var(--ink);transition:background .15s,border-color .15s,transform .15s}
+.quick:hover{background:var(--cream,#fff6d5);border-color:var(--brand)}
+.quick:focus-visible{outline:3px solid #121212;outline-offset:2px;background:var(--cream,#fff6d5)}
+.quick:active{transform:translateY(1px)}
+.quick .pix-icon{transition:transform .15s}
+.quick:hover .pix-icon,.quick:focus-visible .pix-icon{transform:translateY(-3px)}
+.quick b{font-size:14px;line-height:1.25;text-align:center}
+.quick small{font-size:12px;line-height:1.3;color:#5c665f;text-align:center}
 .pix-icon{flex:0 0 auto;width:66px;height:66px;border-radius:50%;background:var(--brand);display:grid;place-items:center}
 .pix-icon svg{width:40px;height:40px;display:block}
 @media(max-width:1120px){.cartoon-collage{opacity:.32;right:-105px}.head-in h1,.head-in .lede{max-width:820px}}
-@media(max-width:760px){.cartoon-collage{display:none}.head-in{min-height:0}.pix-deco2{opacity:.3;right:-40px}.icon-strip{padding:14px 12px;overflow-x:auto;justify-content:flex-start}.pix-icon{width:54px;height:54px}.pix-icon svg{width:33px;height:33px}}
+@media(max-width:760px){.cartoon-collage{display:none}.head-in{min-height:0}.pix-deco2{opacity:.3;right:-40px}.icon-strip{padding:12px;overflow-x:auto;justify-content:flex-start}.quick{flex:0 0 118px}.pix-icon{width:54px;height:54px}.pix-icon svg{width:33px;height:33px}}
 </style></head><body>
 <div class="topbar"><div class="topbar-in">
 <a class="logo" href="#" aria-label="GUM"><svg xmlns="http://www.w3.org/2000/svg" width="129" height="72" fill="none" viewBox="0 0 129 72" role="img" aria-label="GUM"><g clip-path="url(#gum-logo-clip)"><path fill="#FFD000" d="M46.223 35.999c0 9.665-8.06 17.498-17.999 17.498S10.223 45.664 10.223 36 18.283 18.5 28.22 18.5c9.94 0 17.999 7.836 17.999 17.499M82.224 35.999c0 9.665-8.06 17.498-17.999 17.498S46.227 45.662 46.227 36 54.284 18.5 64.223 18.5 82.22 26.336 82.22 35.999"/><path fill="#FFD000" d="M118.223 35.999c0 9.665-8.06 17.498-17.999 17.498S82.223 45.662 82.223 36 90.283 18.5 100.22 18.5s17.999 7.836 17.999 17.499"/><path fill="#000" d="M94.822 30.75h-3.6v14h3.6zM94.824 27.248v3.502h3.6v14h3.601v-14l3.599-.003V44.75h3.6V27.248zM58.822 27.25h-3.6v14h3.6zM69.625 41.25h-10.8v3.5h10.8zM73.22 27.25h-3.599v14h3.6zM22.822 30.75h-3.6v10.5h3.6zM33.625 27.25h-10.8v3.5h10.8zM33.625 41.25h-10.8v3.5h10.8z"/><path fill="#000" d="M26.422 34.25v3.502h7.2v3.499h3.6V34.25z"/></g><defs><clipPath id="gum-logo-clip"><path fill="#fff" d="M10.223 18.5h108v35h-108z"/></clipPath></defs></svg></a>
@@ -200,14 +208,14 @@ header{position:relative;overflow:hidden}
 <button id="runBtn" aria-label="Run the monitor pipeline replay" onclick="runMonitor()">&#9654;&nbsp; Run monitor</button>
 <div id="runbox"><div class="term-head"><span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span><span class="term-title">regulatory-monitor &mdash; run log</span></div><div class="term-body"><div class="line active"><span class="prompt">&#9656;</span>Ready &mdash; press <b>Run monitor</b> to replay collect &#8594; dedupe &#8594; tag &#8594; rate &#8594; digest on 42 announcements (MPFA 27 + SFC 15).</div></div></div>
 </section>
-<div class="icon-strip" aria-hidden="true">
-<span class="pix-icon"><svg viewBox="0 0 48 48"><rect x="11" y="6" width="22" height="30" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M16 14h12M16 20h12M16 26h7" stroke="#121212" stroke-width="3"/><circle cx="31" cy="32" r="8" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M37 38l6 6" stroke="#121212" stroke-width="4"/></svg></span>
-<span class="pix-icon"><svg viewBox="0 0 48 48"><path d="M24 10c-8 0-13 6-13 14v6l-4 6h34l-4-6v-6c0-8-5-14-13-14z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="8" r="3.5" fill="#121212"/><circle cx="24" cy="41" r="4" fill="#121212"/><circle cx="35" cy="13" r="6" fill="#c81e1e" stroke="#fff" stroke-width="2"/></svg></span>
-<span class="pix-icon"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v12c0 10-6 17-15 21C15 39 9 32 9 22V10z" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M24 15v16M16 23h16" stroke="#121212" stroke-width="4"/></svg></span>
-<span class="pix-icon"><svg viewBox="0 0 48 48"><path d="M13 7v13a9 9 0 0 0 18 0V7" fill="none" stroke="#121212" stroke-width="4"/><circle cx="13" cy="7" r="4" fill="#121212"/><circle cx="31" cy="7" r="4" fill="#121212"/><path d="M22 29v5a7 7 0 0 0 7 7h2" fill="none" stroke="#121212" stroke-width="4"/><circle cx="36" cy="37" r="6" fill="#fff" stroke="#121212" stroke-width="3"/></svg></span>
-<span class="pix-icon"><svg viewBox="0 0 48 48"><path d="M8 40h34M12 34V24M22 34V15M32 34V20M42 34V10" stroke="#121212" stroke-width="5"/><path d="M10 22l11-8 9 5 10-11" fill="none" stroke="#fff" stroke-width="3"/></svg></span>
-<span class="pix-icon"><svg viewBox="0 0 48 48"><rect x="7" y="11" width="34" height="24" rx="4" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M15 35l-2 8 13-8" fill="#fff" stroke="#121212" stroke-width="3"/><rect x="14" y="19" width="5" height="5" fill="#121212"/><rect x="22" y="19" width="5" height="5" fill="#121212"/><rect x="30" y="19" width="5" height="5" fill="#121212"/></svg></span>
-</div>
+<nav class="icon-strip" aria-label="Quick actions">
+<button type="button" class="quick" data-quick="search" aria-label="Search announcements — Jump to the list, cursor in the search box"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="6" width="22" height="30" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M16 14h12M16 20h12M16 26h7" stroke="#121212" stroke-width="3"/><circle cx="31" cy="32" r="8" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M37 38l6 6" stroke="#121212" stroke-width="4"/></svg></span><b>Search announcements</b><small>Jump to the list, cursor in the search box</small></button>
+<button type="button" class="quick" data-quick="digest" aria-label="Alert digest — High, then Medium, then Low"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 10c-8 0-13 6-13 14v6l-4 6h34l-4-6v-6c0-8-5-14-13-14z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="8" r="3.5" fill="#121212"/><circle cx="24" cy="41" r="4" fill="#121212"/><circle cx="35" cy="13" r="6" fill="#c81e1e" stroke="#fff" stroke-width="2"/></svg></span><b>Alert digest</b><small>High, then Medium, then Low</small></button>
+<button type="button" class="quick" data-quick="coverage" aria-label="Coverage &amp; limits — What IA / AMCM gaps mean"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 5v12c0 10-6 17-15 21C15 39 9 32 9 22V10z" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M17 24l5 5 9-10" fill="none" stroke="#121212" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Coverage &amp; limits</b><small>What IA / AMCM gaps mean</small></button>
+<button type="button" class="quick" data-quick="high" aria-label="High impact only — Filter to the 5 items needing review"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6L44 40H4z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linejoin="round"/><rect x="21.5" y="19" width="5" height="11" fill="#c81e1e"/><rect x="21.5" y="33" width="5" height="5" fill="#c81e1e"/></svg></span><b>High impact only</b><small>Filter to the 5 items needing review</small></button>
+<button type="button" class="quick" data-quick="overview" aria-label="Overview charts — Impact, regulator, business line, month"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h34M12 34V24M22 34V15M32 34V20M42 34V10" stroke="#121212" stroke-width="5"/><path d="M10 22l11-8 9 5 10-11" fill="none" stroke="#fff" stroke-width="3"/></svg></span><b>Overview charts</b><small>Impact, regulator, business line, month</small></button>
+<button type="button" class="quick" data-quick="copy" aria-label="Copy digest — Copy the digest text to paste anywhere"><span class="pix-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="11" width="34" height="24" rx="4" fill="#fff" stroke="#121212" stroke-width="3"/><path d="M15 35l-2 8 13-8" fill="#fff" stroke="#121212" stroke-width="3"/><rect x="14" y="19" width="5" height="5" fill="#121212"/><rect x="22" y="19" width="5" height="5" fill="#121212"/><rect x="30" y="19" width="5" height="5" fill="#121212"/></svg></span><b>Copy digest</b><small>Copy the digest text to paste anywhere</small></button>
+</nav>
 <div id="results" class="results" hidden aria-hidden="true">
 <div class="stats" id="overview">
 <div class="stat"><b id="sTotal">42</b><span>announcements collected</span></div>
@@ -270,7 +278,7 @@ const steps=['Collecting announcements from MPFA (What’s New, press releases, 
 'Rating impact High / Medium / Low with a written reason for each…',
 'Flagging High and low-confidence items for human review…',
 'Building alert digest. Done — 5 High, 15 Medium, 22 Low.'];
-let hasRun=false,isRunning=false,pendingNav=null;
+let hasRun=false,isRunning=false,pendingNav=null,pendingQuick=null;
 function setResultsVisible(show){
  const r=document.getElementById('results'),f=document.getElementById('coverageFooter');
  [r,f].forEach(el=>{el.hidden=!show;el.setAttribute('aria-hidden',String(!show));
@@ -284,8 +292,8 @@ function runMonitor(){const box=document.getElementById('runbox'),btn=document.g
  const tb=box.querySelector('.term-body');steps.forEach((s,i)=>setTimeout(()=>{tb.innerHTML+=`<div class="line ${i===steps.length-1?'done':'active'}"><span class="prompt">${i===steps.length-1?'\u2713':'\u25b8'}</span>${s}</div>`;document.getElementById('pbar').style.width=((i+1)/steps.length*100)+'%';
   const fi=Math.min(flow.length-1,Math.floor(i/steps.length*flow.length));flow.forEach((x,j)=>x.classList.toggle('on',j<=fi));
   if(i===steps.length-1){btn.disabled=false;btn.textContent='\u21bb Run again';hasRun=true;isRunning=false;render();setResultsVisible(true);
-   const dest=pendingNav;pendingNav=null;
-   setTimeout(()=>{if(dest){goToSection(dest)}else{document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})}},450)}},650*(i+1)))}
+   const dest=pendingNav;pendingNav=null;const pq=pendingQuick;pendingQuick=null;
+   setTimeout(()=>{if(pq){doQuick(pq)}else if(dest){goToSection(dest)}else{document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'})}},450)}},650*(i+1)))}
 /* initial state: header + Run monitor only; data renders/reveals after a run */
 
 
@@ -299,13 +307,33 @@ function goToSection(id){
  if(history.replaceState)history.replaceState(null,'','#'+id);
 }
 document.querySelectorAll('.topnav a').forEach(a=>a.addEventListener('click',e=>{
- e.preventDefault();const id=a.dataset.nav;setActiveNav(id);
+ e.preventDefault();const id=a.dataset.nav;setActiveNav(id);pendingQuick=null;
  if(id==='run-monitor'){pendingNav=null;goToSection(id);return}
  if(!hasRun||isRunning){pendingNav=id;
    document.getElementById('run-monitor').scrollIntoView({behavior:'smooth',block:'start'});
    if(!isRunning){toast('Running the monitor first — then taking you to '+a.textContent);runMonitor()}
    return}
  goToSection(id);
+}));
+/* --- quick-action icon strip: every icon does something --- */
+function doQuick(name){
+ if(name==='search'){setView('list');goToSection('announcements');
+  setTimeout(()=>{const q=document.getElementById('fQ');q.focus({preventScroll:true});q.select()},650);return}
+ if(name==='digest'){goToSection('alert-digest');return}
+ if(name==='coverage'){document.getElementById('coverageFooter').scrollIntoView({behavior:'smooth',block:'start'});
+  document.querySelectorAll('.topnav a').forEach(a=>a.classList.remove('on'));return}
+ if(name==='high'){document.getElementById('fImp').value='High';setView('list');goToSection('announcements');
+  toast('Showing High impact only — 5 items need human review');return}
+ if(name==='overview'){goToSection('overview');return}
+ if(name==='copy'){copyDigest();return}
+}
+document.querySelectorAll('[data-quick]').forEach(b=>b.addEventListener('click',()=>{
+ const name=b.dataset.quick;
+ if(!hasRun||isRunning){pendingQuick=name;pendingNav=null;
+  document.getElementById('run-monitor').scrollIntoView({behavior:'smooth',block:'start'});
+  if(!isRunning){toast('Running the monitor first — then: '+b.querySelector('b').textContent);runMonitor()}
+  return}
+ doQuick(name);
 }));
 /* scroll-spy highlight */
 (function(){const ids=['run-monitor','overview','announcements','alert-digest'];
