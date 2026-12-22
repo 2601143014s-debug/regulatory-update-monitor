@@ -58,7 +58,7 @@ button:active{transform:scale(.97)}
 #runBtn:disabled{opacity:.6;cursor:wait;transform:none}
 button.ghost{background:transparent;color:var(--muted);border:1.5px solid var(--line)}
 button.ghost:hover{color:var(--navy);border-color:#b9c8dc;background:#f4f7fb}
-#runbox{display:none;background:linear-gradient(180deg,#0a1a30,#0d2138);color:#d7e6f5;border:1px solid #1d3a5c;border-radius:16px;margin-bottom:18px;overflow:hidden;box-shadow:0 18px 38px -16px rgba(7,26,51,.55)}
+#runbox{display:block;background:linear-gradient(180deg,#0a1a30,#0d2138);color:#d7e6f5;border:1px solid #1d3a5c;border-radius:16px;margin-bottom:18px;overflow:hidden;box-shadow:0 18px 38px -16px rgba(7,26,51,.55)}
 .term-head{display:flex;align-items:center;gap:7px;padding:12px 16px;background:rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.09)}
 .tdot{width:11px;height:11px;border-radius:50%}
 .tdot.r{background:#f26d6d}.tdot.y{background:#f5c04e}.tdot.g{background:#4ade80}
@@ -133,6 +133,20 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 }
 .empty{border:1.5px dashed #c9a227;background:#fffdf4;border-radius:16px;padding:28px;text-align:center;color:#444}.empty button{margin-top:10px;padding:9px 18px;border-radius:999px;border:0;background:#0b2a4a;color:#fff;cursor:pointer;font-weight:600}.none{color:#888;padding:4px 2px 14px}
 
+
+/* --- run hero: first thing on the page --- */
+.runhero{background:linear-gradient(135deg,#0a2547,#0e3565 60%,#0e5d7c);border-radius:20px;padding:28px 30px 24px;margin-bottom:20px;color:#fff;box-shadow:0 22px 44px -18px rgba(7,26,51,.55);position:relative;overflow:hidden}
+.runhero::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold),#e6c65c 34%,#5ec8e6 72%,transparent)}
+.runhero .eyebrow2{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#ffd970}
+.runhero h2{margin:8px 0 8px;font-size:30px;letter-spacing:-.01em}
+.runhero p{margin:0 0 18px;color:#cfe2f3;line-height:1.6;max-width:760px;font-size:15.5px}
+.runhero .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px;font-size:13px;font-weight:650;color:#e6eef8}
+.runhero .flow span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 12px}
+.runhero .flow i{color:#ffd970;font-style:normal}
+#runBtn{font-size:19px;padding:16px 34px;border-radius:14px;background:linear-gradient(135deg,#e6c65c,var(--gold));color:#0a2547;box-shadow:0 14px 28px -10px rgba(201,162,39,.8)}
+#runBtn:hover{background:linear-gradient(135deg,#f2d67c,#d9b23a)}
+.runhero #runbox{margin:20px 0 0}
+@media(max-width:620px){.runhero{padding:22px 18px}.runhero h2{font-size:24px}#runBtn{width:100%}}
 /* --- insights + presentation --- */
 .insights{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px 24px;margin-bottom:18px}
 .insights h2{margin:0 0 4px;font-size:19px}.insights .sub{color:var(--muted);font-size:13.5px;margin:0 0 18px}
@@ -185,6 +199,14 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 </div>
 </div></header>
 <main>
+<section class="runhero" aria-label="Run the monitor">
+<span class="eyebrow2">Start here</span>
+<h2>Run the monitor</h2>
+<p>One click replays the full pipeline on the 42-item reference run: collect from MPFA and SFC, deduplicate, tag business lines, rate impact with a written reason, and build the alert digest. IA and AMCM boundaries are logged, not bypassed.</p>
+<div class="flow"><span>Collect</span><i>&#8594;</i><span>Dedupe</span><i>&#8594;</i><span>Tag business line</span><i>&#8594;</i><span>Rate impact</span><i>&#8594;</i><span>Alert digest</span></div>
+<button id="runBtn" aria-label="Run the monitor pipeline replay" onclick="runMonitor()">&#9654;&nbsp; Run monitor</button>
+<div id="runbox"><div class="term-head"><span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span><span class="term-title">regulatory-monitor &mdash; run log</span></div><div class="term-body"><div class="line active"><span class="prompt">&#9656;</span>Ready &mdash; press <b>Run monitor</b> to replay collect &#8594; dedupe &#8594; tag &#8594; rate &#8594; digest on 42 announcements (MPFA 27 + SFC 15).</div></div></div>
+</section>
 <div class="stats">
 <div class="stat"><b id="sTotal">42</b><span>announcements collected</span></div>
 <div class="stat sHigh"><b>5</b><span>High impact — human review</span></div>
@@ -201,7 +223,6 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 <div class="chart"><h3>Announcements by month</h3><div id="chMonth"></div></div>
 </div></section>
 <div class="bar">
-<button id="runBtn" aria-label="Run the monitor pipeline replay" onclick="runMonitor()">▶&nbsp; Run monitor</button>
 <select id="fReg" onchange="render()"><option value="">All regulators</option><option>MPFA</option><option>SFC</option></select>
 <select id="fImp" onchange="render()"><option value="">All impact levels</option><option>High</option><option>Medium</option><option>Low</option></select>
 <select id="fBiz" onchange="render()"><option value="">All business lines</option></select>
@@ -211,7 +232,6 @@ footer{max-width:1140px;margin:0 auto;padding:0 24px 44px}
 <button onclick="copyDigest()">Copy alert digest</button>
 <button onclick="exportCSV()">Export filtered (CSV)</button>
 </div>
-<div id="runbox"></div>
 <div class="tabs"><button id="tabList" class="on" onclick="setView('list')">All announcements</button>
 <button id="tabDigest" onclick="setView('digest')">Alert digest (High → Low)</button></div>
 <div id="count"></div><div id="list"></div>
